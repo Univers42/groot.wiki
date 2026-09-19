@@ -10,3 +10,13 @@ printf 'key=%s secret=%s (both must be non-zero)\n' "${#FT_S3_KEY}" "${#FT_S3_SE
 
 42ctl env pull --org univers42 --project groot --env prod --apply
 ```
+
+## Login
+```
+42ctl auth login --password --email email@example.com
+```
+
+## Tenant authentication
+```
+42ctl auth login --tenant <name>
+```
