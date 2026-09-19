@@ -1,4 +1,5 @@
 sudo rm -f /etc/apt/sources.list.d/docker.list
+
 sudo tee /etc/apt/sources.list.d/docker.sources > /dev/null <<'EOF'
 Types: deb
 URIs: https://download.docker.com/linux/debian
@@ -10,5 +11,7 @@ EOF
 cat /etc/apt/sources.list.d/docker.sources
 
 sudo apt-get update
+
 sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin
+
 docker-compose-plugin
