@@ -15,5 +15,9 @@ sudo apt-get update
 
 sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin
 
+```
 
+## Pull vault42 values
+```
+42ctl env pull --org univers42 --project groot --env prod --apply
 ```
